@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Подготовка к ЕГЭ по истории — план и мини-тест | Мусин Таир</title>
+  <meta name="description" content="Интерактивный план подготовки к ЕГЭ по истории: чек-лист, недельный график, советы и мини-тест с проверкой ответов.">
+  <meta name="theme-color" content="#c1121f">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Golos+Text:wght@400;500;600;700&family=Unbounded:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand__mark" aria-hidden="true">МТ</span>
+        <span class="brand__text">
+          <span class="brand__name">Мусин Таир</span>
+          <span class="brand__sub">история · ЕГЭ 2026</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a href="index.html">Главная</a>
+        <a href="history.html">История</a>
+        <a href="practice.html" aria-current="page">Подготовка</a>
+        <a class="nav-cta" href="history.html#structure">ЕГЭ 2026</a>
+      </nav>
+
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- PAGE HERO -->
+    <section class="page-hero" data-word="ПЛАН">
+      <div class="container page-hero__inner">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+          <a href="index.html">Главная</a>
+          <span>/</span>
+          <a href="history.html">История</a>
+          <span>/</span>
+          <span>Подготовка</span>
+        </nav>
+        <p class="eyebrow">Практика · система · результат</p>
+        <h1>План <em>подготовки</em></h1>
+        <p class="page-hero__lead">
+          Подготовка к истории — это не марафон за неделю, а спокойная система.
+          Здесь собраны мой чек-лист, недельный ритм, советы и короткий тест,
+          который можно пройти прямо на странице.
+        </p>
+        <div class="chip-row">
+          <span class="chip"><b>10</b> шагов чек-листа</span>
+          <span class="chip"><b>7</b> дней в неделю</span>
+          <span class="chip"><b>5</b> вопросов теста</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHECKLIST -->
+    <section class="section" id="checklist">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Чек-лист</p>
+            <h2>Мой маршрут <em>по шагам</em></h2>
+          </div>
+          <p>Отмечайте выполненные пункты — прогресс сохранится в браузере, даже если закрыть страницу.</p>
+        </div>
+
+        <div class="split">
+          <div class="checklist-card reveal">
+            <div class="progress" aria-live="polite">
+              <div class="progress__top">
+                <span>Готовность маршрута</span>
+                <span class="progress__value" id="progressValue">0%</span>
+              </div>
+              <div class="progress__bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Прогресс подготовки">
+                <div class="progress__fill" id="progressFill"></div>
+              </div>
+            </div>
+
+            <div class="check-list" id="checkList">
+              <label class="check-row">
+                <input type="checkbox" data-key="plan">
+                <span>Составить общий план до экзамена<small>Разбить месяцы на периоды и темы, отметить контрольные точки.</small></span>
+              </label>
+              <label class="check-row">
+                <input type="checkbox" data-key="demo">
+                <span>Разобрать демоверсию и кодификатор<small>Понять, какие темы входят в курс и как устроены задания.</small></span>
+              </label>
+              <label class="check-row">
+                <input type="checkbox" data-key="periods">
+                <span>Собрать конспекты по пяти периодам<small>Даты, термины, персоналии, карты и культура — в одной системе.</small></span>
+              </label>
+              <label class="check-row">
+                <input type="checkbox" data-key="maps">
+                <span>Отдельно проработать исторические карты<small>Границы, города, походы, изменения территорий по векам.</small></span>
+              </label>
+              <label class="check-row">
+                <input type="checkbox" data-key="terms">
+                <span>Выучить термины по эпохам<small>Определение, пример употребления и привязка к периоду.</small></span>
+              </label>
+              <label class="check-row">
+                <input type="checkbox" data-key="sources">
+                <span>Натренировать анализ источников<small>Автор, эпоха, событие, позиция — по алгоритму.</small></span>
+              </label>
+              <label class="check-row">
+                <input type="checkbox" data-key="causes">
+                <span>Проработать причины и следствия<small>Не заучивать, а выстраивать логические цепочки событий.</small></span>
+              </label>
+              <label class="check-row">
+                <input type="checkbox" data-key="long">
+                <span>Писать развёрнутые ответы по критериям<small>Тезис — факт — объяснение. Регулярно проверять по официальным критериям.</small></span>
+              </label>
+              <label class="check-row">
+                <input type="checkbox" data-key="variants">
+                <span>Решать полные варианты на время<small>Минимум раз в неделю, с последующим разбором ошибок.</small></span>
+              </label>
+              <label class="check-row">
+                <input type="checkbox" data-key="mistakes">
+                <span>Вести тетрадь ошибок<small>Каждую ошибку превращать в правило и повторять через 3–7 дней.</small></span>
+              </label>
+            </div>
+
+            <div class="check-actions">
+              <button class="link-btn" id="resetChecklist" type="button">Сбросить прогресс</button>
+            </div>
+          </div>
+
+          <aside class="aside-card aside-card--red reveal" data-delay="1">
+            <h3>Три правила, которые работают</h3>
+            <ul>
+              <li><span><strong>Регулярность важнее объёма.</strong> 40 минут каждый день дают больше, чем шесть часов раз в неделю.</span></li>
+              <li><span><strong>Активное повторение.</strong> Не перечитывайте конспект — закрывайте его и воспроизводите по памяти.</span></li>
+              <li><span><strong>Разбор ошибок.</strong> Ошибка — это не провал, а точное указание на тему, которую нужно повторить.</span></li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- WEEK -->
+    <section class="section section--tight" id="week">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Ритм недели</p>
+            <h2>Семь дней <em>без перегрузки</em></h2>
+          </div>
+          <p>Каждый день — один акцент. В воскресенье — повторение и отдых.</p>
+        </div>
+
+        <div class="week-grid reveal">
+          <div class="week-day">
+            <b>Пн</b>
+            <span>Карты и схемы</span>
+            <em>40 мин</em>
+          </div>
+          <div class="week-day">
+            <b>Вт</b>
+            <span>Термины и понятия</span>
+            <em>30 мин</em>
+          </div>
+          <div class="week-day">
+            <b>Ср</b>
+            <span>Источники и тексты</span>
+            <em>40 мин</em>
+          </div>
+          <div class="week-day">
+            <b>Чт</b>
+            <span>Хронология периода</span>
+            <em>30 мин</em>
+          </div>
+          <div class="week-day">
+            <b>Пт</b>
+            <span>Тематический тест</span>
+            <em>45 мин</em>
+          </div>
+          <div class="week-day">
+            <b>Сб</b>
+            <span>Развёрнутые ответы</span>
+            <em>60 мин</em>
+          </div>
+          <div class="week-day week-day--off">
+            <b>Вс</b>
+            <span>Повторение ошибок</span>
+            <em>Отдых</em>
+          </div>
+        </div>
+
+        <p class="note reveal" style="margin-top: 1.5rem; max-width: 900px;">
+          График — ориентир, а не догма. Важно сохранять регулярность и оставлять время
+          на отдых: усталость снижает качество запоминания сильнее, чем кажется.
+        </p>
+      </div>
+    </section>
+
+    <!-- QUIZ -->
+    <section class="section" id="quiz">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Мини-тест</p>
+            <h2>Проверьте <em>себя</em></h2>
+          </div>
+          <p>Пять вопросов на базовые даты и события. Выберите вариант и нажмите «Проверить ответы».</p>
+        </div>
+
+        <form class="quiz reveal" id="quizForm" novalidate>
+          <div class="quiz-card">
+            <div class="quiz-card__q"><i>01</i><span>В каком году произошло Крещение Руси?</span></div>
+            <div class="options">
+              <label class="option"><input type="radio" name="q1" value="862"> 862 год</label>
+              <label class="option"><input type="radio" name="q1" value="988" data-correct="true"> 988 год</label>
+              <label class="option"><input type="radio" name="q1" value="1054"> 1054 год</label>
+              <label class="option"><input type="radio" name="q1" value="1147"> 1147 год</label>
+            </div>
+          </div>
+
+          <div class="quiz-card">
+            <div class="quiz-card__q"><i>02</i><span>Кто командовал русским войском в Куликовской битве?</span></div>
+            <div class="options">
+              <label class="option"><input type="radio" name="q2" value="aleksandr"> Александр Невский</label>
+              <label class="option"><input type="radio" name="q2" value="dmitry" data-correct="true"> Дмитрий Донской</label>
+              <label class="option"><input type="radio" name="q2" value="ivan"> Иван Калита</label>
+              <label class="option"><input type="radio" name="q2" value="oleg"> Олег Вещий</label>
+            </div>
+          </div>
+
+          <div class="quiz-card">
+            <div class="quiz-card__q"><i>03</i><span>В каком году было принято Соборное уложение?</span></div>
+            <div class="options">
+              <label class="option"><input type="radio" name="q3" value="1497"> 1497 год</label>
+              <label class="option"><input type="radio" name="q3" value="1550"> 1550 год</label>
+              <label class="option"><input type="radio" name="q3" value="1649" data-correct="true"> 1649 год</label>
+              <label class="option"><input type="radio" name="q3" value="1682"> 1682 год</label>
+            </div>
+          </div>
+
+          <div class="quiz-card">
+            <div class="quiz-card__q"><i>04</i><span>При каком императоре было отменено крепостное право?</span></div>
+            <div class="options">
+              <label class="option"><input type="radio" name="q4" value="nikolay1"> Николай I</label>
+              <label class="option"><input type="radio" name="q4" value="alexander2" data-correct="true"> Александр II</label>
+              <label class="option"><input type="radio" name="q4" value="alexander3"> Александр III</label>
+              <label class="option"><input type="radio" name="q4" value="nikolay2"> Николай II</label>
+            </div>
+          </div>
+
+          <div class="quiz-card">
+            <div class="quiz-card__q"><i>05</i><span>В каком году был образован СССР?</span></div>
+            <div class="options">
+              <label class="option"><input type="radio" name="q5" value="1917"> 1917 год</label>
+              <label class="option"><input type="radio" name="q5" value="1921"> 1921 год</label>
+              <label class="option"><input type="radio" name="q5" value="1922" data-correct="true"> 1922 год</label>
+              <label class="option"><input type="radio" name="q5" value="1924"> 1924 год</label>
+            </div>
+          </div>
+
+          <div class="check-actions">
+            <button class="btn btn--primary" type="submit">
+              Проверить ответы
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+            <button class="btn btn--ghost" type="button" id="resetQuiz">Пройти заново</button>
+          </div>
+
+          <div class="quiz-result" id="quizResult" role="status" aria-live="polite">
+            <div>
+              <div class="quiz-result__score" id="quizScore">0 / 5</div>
+              <div class="quiz-result__text" id="quizText">Выберите ответы во всех вопросах.</div>
+            </div>
+            <a class="btn btn--ghost" href="history.html#periods">Повторить периоды</a>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- TIPS -->
+    <section class="section section--tight" id="tips">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Советы</p>
+            <h2>Что помогает <em>не выгореть</em></h2>
+          </div>
+          <p>Шесть привычек, которые делают подготовку устойчивой.</p>
+        </div>
+
+        <div class="tips-grid">
+          <article class="tip reveal">
+            <div class="tip__icon" aria-hidden="true">01</div>
+            <h3>Учите эпохами</h3>
+            <p>Не разбрасывайтесь темами: разбирайте период целиком, пока не сложится картина.</p>
+          </article>
+          <article class="tip reveal" data-delay="1">
+            <div class="tip__icon" aria-hidden="true">02</div>
+            <h3>Проверяйте себя</h3>
+            <p>После каждого блока — короткий тест. Это показывает реальный уровень, а не ощущение знания.</p>
+          </article>
+          <article class="tip reveal" data-delay="2">
+            <div class="tip__icon" aria-hidden="true">03</div>
+            <h3>Работайте с картой</h3>
+            <p>Карта запоминается лучше, если рисовать её от руки и подписывать объекты по памяти.</p>
+          </article>
+          <article class="tip reveal">
+            <div class="tip__icon" aria-hidden="true">04</div>
+            <h3>Пишите руками</h3>
+            <p>Развёрнутые ответы тренируют формулировки. На экзамене важно уложиться в структуру и время.</p>
+          </article>
+          <article class="tip reveal" data-delay="1">
+            <div class="tip__icon" aria-hidden="true">05</div>
+            <h3>Спите достаточно</h3>
+            <p>Память закрепляется во сне. Ночная зубрёжка перед экзаменом почти не работает.</p>
+          </article>
+          <article class="tip reveal" data-delay="2">
+            <div class="tip__icon" aria-hidden="true">06</div>
+            <h3>Не сравнивайте себя</h3>
+            <p>Ориентир — собственный прогресс и критерии экзамена, а не чужие баллы в сети.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="cta reveal">
+          <span class="cta__mark" aria-hidden="true">2026</span>
+          <div class="cta__text">
+            <p class="eyebrow">Вернуться к теории</p>
+            <h2>Структура экзамена <em>и периоды</em></h2>
+            <p>Если тест показал пробелы — самое время вернуться к странице предмета и повторить ключевые эпохи.</p>
+          </div>
+          <div class="cta__actions">
+            <a class="btn btn--light" href="history.html">
+              Открыть страницу ЕГЭ
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn--outline-light" href="index.html#about">Обо мне</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <span class="brand__mark" aria-hidden="true">МТ</span>
+            <span class="brand__text">
+              <span class="brand__name">Мусин Таир</span>
+              <span class="brand__sub">история · ЕГЭ 2026</span>
+            </span>
+          </a>
+          <p>Личный сайт ученика 11 класса: интересы, подготовка к ЕГЭ по истории и всё, что делает историю живой.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Страницы</h3>
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="history.html">ЕГЭ по истории</a></li>
+            <li><a href="practice.html">Подготовка</a></li>
+            <li><a href="practice.html#quiz">Мини-тест</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Материалы</h3>
+          <ul>
+            <li><a href="https://fipi.ru" target="_blank" rel="noopener">ФИПИ</a></li>
+            <li><a href="https://historyrussia.org" target="_blank" rel="noopener">История.РФ</a></li>
+            <li><a href="https://arzamas.academy" target="_blank" rel="noopener">Arzamas</a></li>
+            <li><a href="https://reshuege.ru" target="_blank" rel="noopener">Решу ЕГЭ</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> Мусин Таир. Учебный проект.</span>
+        <span>Бело-красный стиль · История · ЕГЭ 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
